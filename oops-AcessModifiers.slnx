@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Employee/Employee.csproj" />
+  <Project Path="oops-AcessModifiers/oops-AcessModifiers.csproj" />
+  <Project Path="publicacess/publicacess.csproj" />
+</Solution>
